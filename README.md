@@ -1,3 +1,5 @@
+
+
 # 微信小程序 wepyjs NavBar组件
 ![NavBar](https://raw.githubusercontent.com/chenyangcun/images/master/navbar/navbar.jpg)
 
@@ -57,4 +59,6 @@ npm install wepy-com-navbar --save
 </script>
 ```
 
+## 许可证
 
+MIT
